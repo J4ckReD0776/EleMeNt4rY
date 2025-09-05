@@ -1,0 +1,2 @@
+C:\B4tTleF1lED\Semana_1-C#\Semana_1-C#\obj\Debug\Semana_1-C#.csproj.AssemblyReference.cache
+C:\B4tTleF1lED\Semana_1-C#\Semana_1-C#\obj\Debug\Semana_1-C#.csproj.CoreCompileInputs.cache
